@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  touch-action: manipulation;
+}
+
+canvas,
+#game-canvas {
+  touch-action: none;
+}
+
+button,
+[role="button"] {
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
